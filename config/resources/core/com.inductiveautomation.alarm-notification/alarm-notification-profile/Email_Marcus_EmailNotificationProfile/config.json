@@ -1,0 +1,46 @@
+{
+  "profile": {
+    "type": "EmailNotificationProfileType"
+  },
+  "settings": {
+    "advanced": {
+      "debugModeEnabled": false,
+      "smtpTimeout": 10000,
+      "startTlsEnabled": false
+    },
+    "auditProfile": "",
+    "settings": {
+      "emailProfile": "",
+      "hostname": "smtp.ionos.com",
+      "password": {
+        "data": {
+          "ciphertext": "UFCh_Y-LSlm70g",
+          "encrypted_key": "X-u__KpyovaRwAPoDYCaRgYddbf1Oyl6rtH0_vRqvjmchgy42jBksg",
+          "iv": "WuZoBmzBMrRk69xN",
+          "protected": "eyJhbGciOiJBMjU2S1ciLCJlbmMiOiJBMjU2R0NNIiwiaWF0IjoxNzU5ODg3ODg1LCJ6aXAiOiJERUYifQ",
+          "tag": "9iJrdD-6NjT4P_u_Epuaxw"
+        },
+        "type": "Embedded"
+      },
+      "port": 587,
+      "sslEnabled": true,
+      "useSmtpProfile": false,
+      "username": "marcus@ekceleng.com"
+    },
+    "twoWay": {
+      "gatewayAddress": "",
+      "httpsLinkEnabled": false,
+      "twoWayEnabled": false
+    },
+    "twoWayPop3": {
+      "pop3CustomMessage": "",
+      "pop3DeleteMessage": false,
+      "pop3Hostname": "",
+      "pop3PollingInterval": 60000,
+      "pop3Port": 110,
+      "pop3SslEnabled": false,
+      "pop3TwoWayEnabled": false,
+      "pop3Username": ""
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "stopwatch.png"
+  ],
+  "attributes": {
+    "width": 16,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "8.3-migration",
+      "timestamp": "2025-10-07T22:56:18Z"
+    },
+    "size": 455,
+    "lastModificationSignature": "5c4bfef10696eeb545bc044b4b2efbe4782c0ab6f704ee2f46f36d45120836f8",
+    "height": 16
+  }
+}

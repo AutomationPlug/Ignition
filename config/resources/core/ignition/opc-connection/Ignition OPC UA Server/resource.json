@@ -1,0 +1,19 @@
+{
+  "scope": "A",
+  "description": "A \"loopback\" connection to the Ignition OPC UA server running on this gateway.",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "config.json"
+  ],
+  "attributes": {
+    "lastModification": {
+      "actor": "8.3-migration",
+      "timestamp": "2025-10-07T22:56:19Z"
+    },
+    "uuid": "38183f72-dd5c-42dd-8f9c-2af4862d62df",
+    "lastModificationSignature": "08caca308e995e0c79913f4de420eb2c527f1f78c764682ff2ec044386d9920b",
+    "enabled": true
+  }
+}

@@ -1,0 +1,1612 @@
+{
+  "custom": {},
+  "params": {},
+  "props": {
+    "defaultSize": {
+      "height": 900,
+      "width": 1600
+    }
+  },
+  "root": {
+    "children": [
+      {
+        "meta": {
+          "name": "XYChart"
+        },
+        "position": {
+          "height": 400,
+          "width": 400,
+          "x": 50,
+          "y": 500
+        },
+        "propConfig": {
+          "props.dataSources.MotorTemp[0].Count": {
+            "binding": {
+              "config": {
+                "fallbackDelay": 2.5,
+                "mode": "direct",
+                "tagPath": "[OneDayClass_Workshop_TagProvider]Motor1_AlarmCount_Int"
+              },
+              "type": "tag"
+            }
+          },
+          "props.dataSources.MotorTemp[1].Count": {
+            "binding": {
+              "config": {
+                "fallbackDelay": 2.5,
+                "mode": "direct",
+                "tagPath": "[OneDayClass_Workshop_TagProvider]Motor2_AlarmCount_Int"
+              },
+              "type": "tag"
+            }
+          }
+        },
+        "props": {
+          "cursor": {
+            "enabled": false
+          },
+          "dataSources": {
+            "MotorTemp": [
+              {
+                "Motor": 1
+              },
+              {
+                "Motor": 2
+              }
+            ]
+          },
+          "legend": {
+            "enabled": false
+          },
+          "selection": {
+            "enabled": true
+          },
+          "series": [
+            {
+              "candlestick": {
+                "appearance": {
+                  "deriveFieldsFromData": {
+                    "fill": {
+                      "color": "",
+                      "opacity": ""
+                    },
+                    "stroke": {
+                      "color": "",
+                      "opacity": "",
+                      "width": ""
+                    }
+                  },
+                  "fill": {
+                    "color": "",
+                    "opacity": 1
+                  },
+                  "heatRules": {
+                    "dataField": "",
+                    "enabled": false,
+                    "max": "",
+                    "min": ""
+                  },
+                  "stacked": false,
+                  "stroke": {
+                    "color": "",
+                    "opacity": 1,
+                    "width": 1
+                  }
+                },
+                "high": {
+                  "x": "",
+                  "y": ""
+                },
+                "low": {
+                  "x": "",
+                  "y": ""
+                },
+                "open": {
+                  "x": "",
+                  "y": ""
+                }
+              },
+              "column": {
+                "appearance": {
+                  "deriveFieldsFromData": {
+                    "fill": {
+                      "color": "",
+                      "opacity": ""
+                    },
+                    "stroke": {
+                      "color": "",
+                      "opacity": "",
+                      "width": ""
+                    }
+                  },
+                  "fill": {
+                    "color": "#927878",
+                    "opacity": 1
+                  },
+                  "heatRules": {
+                    "dataField": "",
+                    "enabled": false,
+                    "max": "",
+                    "min": ""
+                  },
+                  "height": null,
+                  "stacked": false,
+                  "stroke": {
+                    "color": "",
+                    "opacity": 1,
+                    "width": 1
+                  },
+                  "width": null
+                },
+                "open": {
+                  "x": "",
+                  "y": ""
+                }
+              },
+              "data": {
+                "source": "MotorTemp",
+                "x": "Motor",
+                "y": "Count"
+              },
+              "defaultState": {
+                "visible": true
+              },
+              "hiddenInLegend": false,
+              "label": {
+                "text": "Motor # Temp"
+              },
+              "line": {
+                "appearance": {
+                  "bullets": [
+                    {
+                      "deriveFieldsFromData": {
+                        "fill": {
+                          "color": "",
+                          "opacity": ""
+                        },
+                        "rotation": "",
+                        "stroke": {
+                          "color": "",
+                          "opacity": "",
+                          "width": ""
+                        }
+                      },
+                      "enabled": false,
+                      "fill": {
+                        "color": "",
+                        "opacity": 1
+                      },
+                      "heatRules": {
+                        "dataField": "",
+                        "enabled": false,
+                        "max": 100,
+                        "min": 2
+                      },
+                      "height": 10,
+                      "label": {
+                        "hideOversized": true,
+                        "position": {
+                          "dx": 0,
+                          "dy": 0
+                        },
+                        "text": "{value}",
+                        "truncate": true
+                      },
+                      "radius": 5,
+                      "render": "circle",
+                      "rotation": 0,
+                      "stroke": {
+                        "color": "",
+                        "opacity": 1,
+                        "width": 1
+                      },
+                      "tooltip": {
+                        "background": {
+                          "color": "",
+                          "opacity": 1
+                        },
+                        "cornerRadius": 3,
+                        "enabled": true,
+                        "getFillFromObject": true,
+                        "pointerLength": 4,
+                        "text": "{name}: [bold]{valueY}[/]"
+                      },
+                      "width": 10
+                    }
+                  ],
+                  "connect": true,
+                  "fill": {
+                    "color": "",
+                    "opacity": 0
+                  },
+                  "minDistance": 0.5,
+                  "stroke": {
+                    "color": "",
+                    "dashArray": "",
+                    "opacity": 1,
+                    "width": 3
+                  },
+                  "tensionX": 1,
+                  "tensionY": 1
+                },
+                "open": {
+                  "x": "",
+                  "y": ""
+                }
+              },
+              "name": "MotorTemp",
+              "render": "column",
+              "stepLine": {
+                "appearance": {
+                  "bullets": [
+                    {
+                      "deriveFieldsFromData": {
+                        "fill": {
+                          "color": "",
+                          "opacity": ""
+                        },
+                        "rotation": "",
+                        "stroke": {
+                          "color": "",
+                          "opacity": "",
+                          "width": ""
+                        }
+                      },
+                      "enabled": true,
+                      "fill": {
+                        "color": "",
+                        "opacity": 1
+                      },
+                      "heatRules": {
+                        "dataField": "",
+                        "enabled": false,
+                        "max": 100,
+                        "min": 2
+                      },
+                      "height": 10,
+                      "label": {
+                        "hideOversized": true,
+                        "position": {
+                          "dx": 0,
+                          "dy": 0
+                        },
+                        "text": "{value}",
+                        "truncate": true
+                      },
+                      "radius": 5,
+                      "render": "circle",
+                      "rotation": 0,
+                      "stroke": {
+                        "color": "",
+                        "opacity": 1,
+                        "width": 1
+                      },
+                      "tooltip": {
+                        "background": {
+                          "color": "",
+                          "opacity": 1
+                        },
+                        "cornerRadius": 3,
+                        "enabled": true,
+                        "getFillFromObject": true,
+                        "pointerLength": 4,
+                        "text": "{name}: [bold]{valueY}[/]"
+                      },
+                      "width": 10
+                    }
+                  ],
+                  "connect": true,
+                  "fill": {
+                    "color": "",
+                    "opacity": 0
+                  },
+                  "minDistance": 0.5,
+                  "stroke": {
+                    "color": "",
+                    "dashArray": "",
+                    "opacity": 1,
+                    "width": 3
+                  },
+                  "tensionX": 1,
+                  "tensionY": 1
+                },
+                "open": {
+                  "x": "",
+                  "y": ""
+                }
+              },
+              "tooltip": {
+                "background": {
+                  "color": "",
+                  "opacity": 1
+                },
+                "cornerRadius": 3,
+                "enabled": true,
+                "pointerLength": 4,
+                "text": "{name}: [bold]{valueY}[/]"
+              },
+              "visible": true,
+              "xAxis": "Motor",
+              "yAxis": "Count",
+              "zIndex": 0
+            }
+          ],
+          "title": {
+            "text": "Alarm Counts Per Motor"
+          },
+          "xAxes": [
+            {
+              "appearance": {
+                "font": {
+                  "size": "",
+                  "weight": 500
+                },
+                "grid": {
+                  "color": "",
+                  "dashArray": "",
+                  "minDistance": 60,
+                  "opacity": 1,
+                  "position": 0.5
+                },
+                "inside": false,
+                "labels": {
+                  "color": "",
+                  "horizontalCenter": "middle",
+                  "opacity": 1,
+                  "rotation": 0,
+                  "verticalCenter": "middle"
+                },
+                "opposite": false
+              },
+              "category": {
+                "break": {
+                  "enabled": false,
+                  "endCategory": "",
+                  "size": 0.05,
+                  "startCategory": ""
+                }
+              },
+              "date": {
+                "baseInterval": {
+                  "count": 1,
+                  "enabled": false,
+                  "skipEmptyPeriods": false,
+                  "timeUnit": "hour"
+                },
+                "break": {
+                  "enabled": false,
+                  "endDate": "",
+                  "size": 0.05,
+                  "startDate": ""
+                },
+                "format": "M/d",
+                "inputFormat": "yyyy-MM-dd kk:mm:ss",
+                "range": {
+                  "max": "",
+                  "min": "",
+                  "useStrict": false
+                }
+              },
+              "inversed": false,
+              "label": {
+                "color": "",
+                "enabled": true,
+                "text": "Motor"
+              },
+              "name": "Motor",
+              "render": "category",
+              "tooltip": {
+                "background": {
+                  "color": "",
+                  "opacity": 1
+                },
+                "cornerRadius": 3,
+                "enabled": true,
+                "pointerLength": 4,
+                "text": ""
+              },
+              "value": {
+                "break": {
+                  "enabled": false,
+                  "endValue": 100,
+                  "size": 0.05,
+                  "startValue": 0
+                },
+                "format": "#,###.##",
+                "logarithmic": false,
+                "range": {
+                  "max": "",
+                  "min": "",
+                  "useStrict": false
+                }
+              },
+              "visible": true
+            }
+          ],
+          "yAxes": [
+            {
+              "appearance": {
+                "font": {
+                  "size": "",
+                  "weight": 500
+                },
+                "grid": {
+                  "color": "",
+                  "dashArray": "",
+                  "minDistance": null,
+                  "opacity": 1,
+                  "position": 0.5
+                },
+                "inside": false,
+                "labels": {
+                  "color": "",
+                  "horizontalCenter": "middle",
+                  "opacity": 1,
+                  "rotation": 0,
+                  "verticalCenter": "middle"
+                },
+                "opposite": false
+              },
+              "category": {
+                "break": {
+                  "enabled": false,
+                  "endCategory": "",
+                  "size": 0.05,
+                  "startCategory": ""
+                }
+              },
+              "date": {
+                "baseInterval": {
+                  "count": 1,
+                  "enabled": false,
+                  "skipEmptyPeriods": false,
+                  "timeUnit": "hour"
+                },
+                "break": {
+                  "enabled": false,
+                  "endDate": "",
+                  "size": 0.05,
+                  "startDate": ""
+                },
+                "format": "M/d/yyyy HH:mm:ss",
+                "inputFormat": "yyyy-MM-dd kk:mm:ss",
+                "range": {
+                  "max": "",
+                  "min": "",
+                  "useStrict": false
+                }
+              },
+              "inversed": false,
+              "label": {
+                "color": "",
+                "enabled": true,
+                "text": "Count"
+              },
+              "name": "Count",
+              "render": "value",
+              "tooltip": {
+                "background": {
+                  "color": "",
+                  "opacity": 1
+                },
+                "cornerRadius": 3,
+                "enabled": true,
+                "pointerLength": 4,
+                "text": ""
+              },
+              "value": {
+                "break": {
+                  "enabled": false,
+                  "endValue": 100,
+                  "size": 0.05,
+                  "startValue": 0
+                },
+                "format": "#,###.##",
+                "logarithmic": false,
+                "range": {
+                  "max": "",
+                  "min": 0,
+                  "useStrict": false
+                }
+              },
+              "visible": true
+            }
+          ]
+        },
+        "type": "ia.chart.xy"
+      },
+      {
+        "meta": {
+          "name": "Motor1_Slider"
+        },
+        "position": {
+          "height": 32,
+          "width": 300,
+          "x": 127.25,
+          "y": 197
+        },
+        "propConfig": {
+          "props.value": {
+            "binding": {
+              "config": {
+                "bidirectional": true,
+                "fallbackDelay": 2.5,
+                "mode": "direct",
+                "tagPath": "[OneDayClass_Workshop_TagProvider]Motor1_Temp_Int"
+              },
+              "type": "tag"
+            }
+          }
+        },
+        "type": "ia.input.slider"
+      },
+      {
+        "meta": {
+          "name": "Motor1_LinearScale"
+        },
+        "position": {
+          "height": 300,
+          "rotate": {
+            "angle": "90deg"
+          },
+          "width": 80,
+          "x": 237.25,
+          "y": 119
+        },
+        "propConfig": {
+          "props.indicators[0].value": {
+            "binding": {
+              "config": {
+                "fallbackDelay": 2.5,
+                "mode": "direct",
+                "tagPath": "[OneDayClass_Workshop_TagProvider]Motor1_TempHighSetPoint_Int"
+              },
+              "type": "tag"
+            }
+          }
+        },
+        "props": {
+          "indicators": [
+            {
+              "color": "",
+              "extent": 100,
+              "indicatorStyle": "range",
+              "label": "",
+              "labelAngle": 270,
+              "labelColor": "",
+              "length": 25,
+              "opacity": 0.4,
+              "stroke": 1.5
+            }
+          ],
+          "mirror": true,
+          "style": {
+            "backgroundColor": "#FFFFFF"
+          }
+        },
+        "type": "ia.display.linear-scale"
+      },
+      {
+        "meta": {
+          "name": "Motor_Symbol"
+        },
+        "position": {
+          "height": 57,
+          "width": 112,
+          "x": 202.75,
+          "y": 121
+        },
+        "props": {
+          "elements": [
+            {
+              "name": "symbol",
+              "type": "symbol"
+            },
+            {
+              "elements": [
+                {
+                  "elements": [
+                    {
+                      "name": "stop",
+                      "offset": "0",
+                      "stopColor": "#4D4D4D",
+                      "style": {
+                        "stopColor": "#4D4D4D"
+                      },
+                      "type": "stop"
+                    },
+                    {
+                      "name": "stop",
+                      "offset": "0.03",
+                      "stopColor": "#5F5F5F",
+                      "style": {
+                        "stopColor": "#5F5F5F"
+                      },
+                      "type": "stop"
+                    },
+                    {
+                      "name": "stop",
+                      "offset": "0.1",
+                      "stopColor": "#848484",
+                      "style": {
+                        "stopColor": "#848484"
+                      },
+                      "type": "stop"
+                    },
+                    {
+                      "name": "stop",
+                      "offset": "0.17",
+                      "stopColor": "#A3A3A3",
+                      "style": {
+                        "stopColor": "#A3A3A3"
+                      },
+                      "type": "stop"
+                    },
+                    {
+                      "name": "stop",
+                      "offset": "0.25",
+                      "stopColor": "#BBBBBB",
+                      "style": {
+                        "stopColor": "#BBBBBB"
+                      },
+                      "type": "stop"
+                    },
+                    {
+                      "name": "stop",
+                      "offset": "0.33",
+                      "stopColor": "#CCCCCC",
+                      "style": {
+                        "stopColor": "#CCCCCC"
+                      },
+                      "type": "stop"
+                    },
+                    {
+                      "name": "stop",
+                      "offset": "0.41",
+                      "stopColor": "#D6D6D6",
+                      "style": {
+                        "stopColor": "#D6D6D6"
+                      },
+                      "type": "stop"
+                    },
+                    {
+                      "name": "stop",
+                      "offset": "0.52",
+                      "stopColor": "#D9D9D9",
+                      "style": {
+                        "stopColor": "#D9D9D9"
+                      },
+                      "type": "stop"
+                    },
+                    {
+                      "name": "stop",
+                      "offset": "0.63",
+                      "stopColor": "#D6D6D6",
+                      "style": {
+                        "stopColor": "#D6D6D6"
+                      },
+                      "type": "stop"
+                    },
+                    {
+                      "name": "stop",
+                      "offset": "0.72",
+                      "stopColor": "#CCCCCC",
+                      "style": {
+                        "stopColor": "#CCCCCC"
+                      },
+                      "type": "stop"
+                    },
+                    {
+                      "name": "stop",
+                      "offset": "0.8",
+                      "stopColor": "#BBBBBB",
+                      "style": {
+                        "stopColor": "#BBBBBB"
+                      },
+                      "type": "stop"
+                    },
+                    {
+                      "name": "stop",
+                      "offset": "0.87",
+                      "stopColor": "#A3A3A3",
+                      "style": {
+                        "stopColor": "#A3A3A3"
+                      },
+                      "type": "stop"
+                    },
+                    {
+                      "name": "stop",
+                      "offset": "0.94",
+                      "stopColor": "#858585",
+                      "style": {
+                        "stopColor": "#858585"
+                      },
+                      "type": "stop"
+                    },
+                    {
+                      "name": "stop",
+                      "offset": "1",
+                      "stopColor": "#666666",
+                      "style": {
+                        "stopColor": "#666666"
+                      },
+                      "type": "stop"
+                    }
+                  ],
+                  "gradientUnits": "userSpaceOnUse",
+                  "id": "SVGID_1_",
+                  "name": "SVGID_1_",
+                  "type": "linearGradient",
+                  "x1": "103.1523",
+                  "x2": "103.1523",
+                  "y1": "31.4185",
+                  "y2": "26.6895"
+                },
+                {
+                  "d": "M93.806,26.689H112.5v4.729H93.806V26.689",
+                  "fill": {
+                    "url": "url(#SVGID_1_)"
+                  },
+                  "name": "path",
+                  "type": "path"
+                }
+              ],
+              "id": "Group_Shaft",
+              "name": "Group_Shaft",
+              "type": "group"
+            },
+            {
+              "elements": [
+                {
+                  "elements": [
+                    {
+                      "name": "stop",
+                      "offset": "0",
+                      "stopColor": "#4D4D4D",
+                      "style": {
+                        "stopColor": "#4D4D4D"
+                      },
+                      "type": "stop"
+                    },
+                    {
+                      "name": "stop",
+                      "offset": "0.52",
+                      "stopColor": "#B2B2B2",
+                      "style": {
+                        "stopColor": "#B2B2B2"
+                      },
+                      "type": "stop"
+                    },
+                    {
+                      "name": "stop",
+                      "offset": "1",
+                      "stopColor": "#666666",
+                      "style": {
+                        "stopColor": "#666666"
+                      },
+                      "type": "stop"
+                    }
+                  ],
+                  "gradientUnits": "userSpaceOnUse",
+                  "id": "SVGID_2_",
+                  "name": "SVGID_2_",
+                  "type": "linearGradient",
+                  "x1": "95.4951",
+                  "x2": "95.4951",
+                  "y1": "54.8413",
+                  "y2": "1.0142"
+                },
+                {
+                  "d": "M94.932,1.014h1.127v53.828h-1.127V1.014z",
+                  "fill": {
+                    "url": "url(#SVGID_2_)"
+                  },
+                  "name": "path",
+                  "type": "path"
+                }
+              ],
+              "id": "Group_ShaftFacePlate",
+              "name": "Group_ShaftFacePlate",
+              "type": "group"
+            },
+            {
+              "elements": [
+                {
+                  "elements": [
+                    {
+                      "name": "stop",
+                      "offset": "0.17",
+                      "stopColor": "#4D4D4D",
+                      "style": {
+                        "stopColor": "#4D4D4D"
+                      },
+                      "type": "stop"
+                    },
+                    {
+                      "name": "stop",
+                      "offset": "0.23",
+                      "stopColor": "#5A5A5A",
+                      "style": {
+                        "stopColor": "#5A5A5A"
+                      },
+                      "type": "stop"
+                    },
+                    {
+                      "name": "stop",
+                      "offset": "0.34",
+                      "stopColor": "#7D7D7D",
+                      "style": {
+                        "stopColor": "#7D7D7D"
+                      },
+                      "type": "stop"
+                    },
+                    {
+                      "name": "stop",
+                      "offset": "0.48",
+                      "stopColor": "#B2B2B2",
+                      "style": {
+                        "stopColor": "#B2B2B2"
+                      },
+                      "type": "stop"
+                    },
+                    {
+                      "name": "stop",
+                      "offset": "0.57",
+                      "stopColor": "#A8A8A8",
+                      "style": {
+                        "stopColor": "#A8A8A8"
+                      },
+                      "type": "stop"
+                    },
+                    {
+                      "name": "stop",
+                      "offset": "0.73",
+                      "stopColor": "#8B8B8B",
+                      "style": {
+                        "stopColor": "#8B8B8B"
+                      },
+                      "type": "stop"
+                    },
+                    {
+                      "name": "stop",
+                      "offset": "0.94",
+                      "stopColor": "#5C5C5C",
+                      "style": {
+                        "stopColor": "#5C5C5C"
+                      },
+                      "type": "stop"
+                    },
+                    {
+                      "name": "stop",
+                      "offset": "1",
+                      "stopColor": "#4D4D4D",
+                      "style": {
+                        "stopColor": "#4D4D4D"
+                      },
+                      "type": "stop"
+                    }
+                  ],
+                  "gradientUnits": "userSpaceOnUse",
+                  "id": "SVGID_3_",
+                  "name": "SVGID_3_",
+                  "type": "linearGradient",
+                  "x1": "42.1606",
+                  "x2": "42.1606",
+                  "y1": "57.3208",
+                  "y2": "1.001"
+                },
+                {
+                  "d": "M14.077,57.32V1.014c0,0-13.035-0.479-14.077,4.392c0,0-0.06,46.843,0,47.184   C0.875,57.536,11.6,57.32,11.6,57.32h72.747V1.014h-70.27",
+                  "fill": {
+                    "url": "url(#SVGID_3_)"
+                  },
+                  "name": "path",
+                  "type": "path"
+                },
+                {
+                  "d": "M18.582,7.996h7.207V1.014h-7.207V7.996z",
+                  "fill": {
+                    "paint": "#B2B2B2"
+                  },
+                  "name": "path",
+                  "type": "path"
+                },
+                {
+                  "cx": "22.185",
+                  "cy": "4.505",
+                  "fill": {
+                    "paint": "#333333"
+                  },
+                  "name": "circle",
+                  "r": "2.252",
+                  "type": "circle"
+                },
+                {
+                  "d": "M14.077,44.482l-3.604-1.352v-4.505l3.604-2.478V44.482z",
+                  "fill": {
+                    "paint": "#4C4C4C"
+                  },
+                  "name": "path",
+                  "type": "path"
+                },
+                {
+                  "d": "M13.952,1.008h0.251v56.306h-0.251V1.008z",
+                  "fill": {
+                    "paint": "#666666"
+                  },
+                  "name": "path",
+                  "type": "path"
+                },
+                {
+                  "d": "M84.221,1.008h0.251v56.306h-0.251V1.008z",
+                  "fill": {
+                    "paint": "#666666"
+                  },
+                  "name": "path",
+                  "type": "path"
+                },
+                {
+                  "elements": [
+                    {
+                      "name": "stop",
+                      "offset": "0",
+                      "stopColor": "#333333",
+                      "style": {
+                        "stopColor": "#333333"
+                      },
+                      "type": "stop"
+                    },
+                    {
+                      "name": "stop",
+                      "offset": "0.52",
+                      "stopColor": "#D9D9D9",
+                      "style": {
+                        "stopColor": "#D9D9D9"
+                      },
+                      "type": "stop"
+                    },
+                    {
+                      "name": "stop",
+                      "offset": "1",
+                      "stopColor": "#333333",
+                      "style": {
+                        "stopColor": "#333333"
+                      },
+                      "type": "stop"
+                    }
+                  ],
+                  "gradientUnits": "userSpaceOnUse",
+                  "id": "SVGID_4_",
+                  "name": "SVGID_4_",
+                  "type": "linearGradient",
+                  "x1": "89.0762",
+                  "x2": "89.0762",
+                  "y1": "54.8413",
+                  "y2": "3.3789"
+                },
+                {
+                  "d": "M84.347,54.841h3.491c5.203,0,5.968-2.252,5.968-2.252V5.856c0,0-1.138-2.478-6.869-2.478h-2.59",
+                  "fill": {
+                    "url": "url(#SVGID_4_)"
+                  },
+                  "name": "path",
+                  "type": "path"
+                }
+              ],
+              "id": "Group_MotorBody_1_",
+              "name": "Group_MotorBody_1_",
+              "type": "group"
+            },
+            {
+              "elements": [
+                {
+                  "d": "M28.041,0h54.053v5.856H28.041V0z",
+                  "fill": {
+                    "paint": "#999999"
+                  },
+                  "name": "path",
+                  "type": "path"
+                }
+              ],
+              "id": "Group_BodySupport",
+              "name": "Group_BodySupport",
+              "type": "group"
+            },
+            {
+              "elements": [
+                {
+                  "d": "M14.077,7.996h70.27v2.252h-70.27V7.996z",
+                  "fill": {
+                    "paint": "#4C4C4C"
+                  },
+                  "name": "path",
+                  "type": "path"
+                },
+                {
+                  "d": "M14.077,12.725h70.27v2.252h-70.27V12.725z",
+                  "fill": {
+                    "paint": "#4C4C4C"
+                  },
+                  "name": "path",
+                  "type": "path"
+                },
+                {
+                  "d": "M14.077,17.455h70.27v2.252h-70.27V17.455z",
+                  "fill": {
+                    "paint": "#4C4C4C"
+                  },
+                  "name": "path",
+                  "type": "path"
+                },
+                {
+                  "d": "M14.077,22.185h70.27v2.252h-70.27V22.185z",
+                  "fill": {
+                    "paint": "#4C4C4C"
+                  },
+                  "name": "path",
+                  "type": "path"
+                },
+                {
+                  "d": "M14.077,26.689h70.27v2.478h-70.27V26.689z",
+                  "fill": {
+                    "paint": "#4C4C4C"
+                  },
+                  "name": "path",
+                  "type": "path"
+                },
+                {
+                  "d": "M14.077,31.418h70.27v2.478h-70.27V31.418z",
+                  "fill": {
+                    "paint": "#4C4C4C"
+                  },
+                  "name": "path",
+                  "type": "path"
+                },
+                {
+                  "d": "M14.077,36.148h70.27V38.4h-70.27V36.148z",
+                  "fill": {
+                    "paint": "#4C4C4C"
+                  },
+                  "name": "path",
+                  "type": "path"
+                },
+                {
+                  "d": "M14.077,40.878h70.27v2.252h-70.27V40.878z",
+                  "fill": {
+                    "paint": "#4C4C4C"
+                  },
+                  "name": "path",
+                  "type": "path"
+                },
+                {
+                  "d": "M14.077,45.607h70.27v2.253h-70.27V45.607z",
+                  "fill": {
+                    "paint": "#4C4C4C"
+                  },
+                  "name": "path",
+                  "type": "path"
+                }
+              ],
+              "id": "Group_HeatSink",
+              "name": "Group_HeatSink",
+              "type": "group"
+            },
+            {
+              "elements": [
+                {
+                  "d": "M46.734,24.437h35.359V57.32H46.734V24.437z",
+                  "fill": {
+                    "paint": "#999999"
+                  },
+                  "name": "path",
+                  "type": "path"
+                },
+                {
+                  "d": "M50.338,28.04H78.49v25.676H50.338V28.04z",
+                  "fill": {
+                    "paint": "#B2B2B2"
+                  },
+                  "name": "path",
+                  "type": "path"
+                },
+                {
+                  "fill": {
+                    "paint": "#4D4D4D"
+                  },
+                  "name": "polygon",
+                  "points": "50.338,53.716 50.338,28.04 49.212,27.013 49.212,54.561  ",
+                  "type": "polygon"
+                },
+                {
+                  "fill": {
+                    "paint": "#C6C6C6"
+                  },
+                  "name": "polygon",
+                  "points": "50.338,28.04 78.49,28.04 79.416,27.013 49.212,27.013  ",
+                  "type": "polygon"
+                },
+                {
+                  "fill": {
+                    "paint": "#C6C6C6"
+                  },
+                  "name": "polygon",
+                  "points": "78.29,27.858 78.29,53.534 79.416,54.561 79.416,27.013  ",
+                  "type": "polygon"
+                },
+                {
+                  "fill": {
+                    "paint": "#4D4D4D"
+                  },
+                  "name": "polygon",
+                  "points": "78.29,53.534 50.138,53.535 49.212,54.561 79.416,54.561  ",
+                  "type": "polygon"
+                }
+              ],
+              "id": "Group_Wiring_Box",
+              "name": "Group_Wiring_Box",
+              "type": "group"
+            }
+          ],
+          "viewBox": "0 0 112.5 57.32"
+        },
+        "type": "ia.shapes.svg"
+      },
+      {
+        "meta": {
+          "name": "Motor1)Icon"
+        },
+        "position": {
+          "height": 50,
+          "width": 50,
+          "x": 72.75,
+          "y": 228.993
+        },
+        "props": {
+          "path": "material/looks_one"
+        },
+        "type": "ia.display.icon"
+      },
+      {
+        "meta": {
+          "name": "Motor2)_LinearScale"
+        },
+        "position": {
+          "height": 300,
+          "rotate": {
+            "angle": "90deg"
+          },
+          "width": 80,
+          "x": 237.24599999999998,
+          "y": 230.997
+        },
+        "propConfig": {
+          "props.indicators[0].value": {
+            "binding": {
+              "config": {
+                "fallbackDelay": 2.5,
+                "mode": "direct",
+                "tagPath": "[OneDayClass_Workshop_TagProvider]Motor2_TempHighSetPoint_Int"
+              },
+              "type": "tag"
+            }
+          }
+        },
+        "props": {
+          "indicators": [
+            {
+              "color": "",
+              "extent": 100,
+              "indicatorStyle": "range",
+              "label": "",
+              "labelAngle": 270,
+              "labelColor": "",
+              "length": 25,
+              "opacity": 0.4,
+              "stroke": 1.5
+            }
+          ],
+          "mirror": true,
+          "style": {
+            "backgroundColor": "#FFFFFF"
+          }
+        },
+        "type": "ia.display.linear-scale"
+      },
+      {
+        "meta": {
+          "name": "Motor2_Icon"
+        },
+        "position": {
+          "height": 50,
+          "width": 50,
+          "x": 74.246,
+          "y": 340.997
+        },
+        "props": {
+          "path": "material/looks_two"
+        },
+        "type": "ia.display.icon"
+      },
+      {
+        "meta": {
+          "name": "Motor2_Slider"
+        },
+        "position": {
+          "height": 32,
+          "width": 300,
+          "x": 127.24600000000001,
+          "y": 308.997
+        },
+        "propConfig": {
+          "props.value": {
+            "binding": {
+              "config": {
+                "bidirectional": true,
+                "fallbackDelay": 2.5,
+                "mode": "direct",
+                "tagPath": "[OneDayClass_Workshop_TagProvider]Motor2_Temp_Int"
+              },
+              "type": "tag"
+            }
+          }
+        },
+        "type": "ia.input.slider"
+      },
+      {
+        "meta": {
+          "name": "AlarmStatusTable"
+        },
+        "position": {
+          "height": 400,
+          "width": 900,
+          "x": 550,
+          "y": 50
+        },
+        "props": {
+          "filters": {
+            "active": {
+              "priorities": {
+                "critical": false,
+                "high": false,
+                "low": false,
+                "medium": false
+              }
+            }
+          },
+          "refreshRate": 1000
+        },
+        "type": "ia.display.alarmstatustable"
+      },
+      {
+        "meta": {
+          "name": "TimeSeriesChart"
+        },
+        "position": {
+          "height": 400,
+          "width": 900,
+          "x": 550,
+          "y": 500
+        },
+        "propConfig": {
+          "props.series[0].data": {
+            "binding": {
+              "config": {
+                "aggregate": "MinMax",
+                "avoidScanClassValidation": true,
+                "dateRange": {
+                  "mostRecent": "1",
+                  "mostRecentUnits": "HOUR"
+                },
+                "enableValueCache": true,
+                "ignoreBadQuality": false,
+                "polling": {
+                  "enabled": true,
+                  "rate": "2"
+                },
+                "preventInterpolation": false,
+                "returnFormat": "Wide",
+                "returnSize": {
+                  "delay": "2",
+                  "delayUnits": "SEC",
+                  "type": "INTERVAL"
+                },
+                "tags": [
+                  {
+                    "alias": "Motor1",
+                    "path": "[Historian_QuestDb/ignition-thebeef:onedayclass_workshop_tagprovider]motor1_temp_int"
+                  },
+                  {
+                    "alias": "Motor2",
+                    "path": "[Historian_QuestDb/ignition-thebeef:onedayclass_workshop_tagprovider]motor2_temp_int"
+                  }
+                ],
+                "valueFormat": "DATASET"
+              },
+              "type": "tag-history"
+            }
+          }
+        },
+        "props": {
+          "legend": {
+            "visible": true
+          },
+          "plots": [
+            {
+              "axes": [
+                {
+                  "alignment": "left",
+                  "grid": {
+                    "color": "",
+                    "dashArray": 0,
+                    "opacity": 0.9,
+                    "style": {
+                      "classes": ""
+                    },
+                    "visible": false
+                  },
+                  "label": {
+                    "font": {
+                      "color": "",
+                      "size": 10
+                    },
+                    "offset": 0,
+                    "style": {
+                      "classes": ""
+                    },
+                    "text": "Temp C",
+                    "visible": true
+                  },
+                  "max": 110,
+                  "min": -10,
+                  "name": "y",
+                  "style": {
+                    "classes": ""
+                  },
+                  "tick": {
+                    "color": "",
+                    "count": "Auto",
+                    "label": {
+                      "font": {
+                        "color": "",
+                        "size": 10
+                      },
+                      "format": "Auto",
+                      "style": {
+                        "classes": ""
+                      }
+                    },
+                    "style": {
+                      "classes": ""
+                    }
+                  },
+                  "width": 60
+                }
+              ],
+              "markers": [
+                {
+                  "axis": "y",
+                  "line": {
+                    "color": "",
+                    "dashArray": 0,
+                    "label": {
+                      "font": {
+                        "color": "",
+                        "size": 10
+                      },
+                      "position": "right",
+                      "style": {
+                        "classes": ""
+                      },
+                      "text": ""
+                    },
+                    "opacity": 0.5,
+                    "style": {
+                      "classes": ""
+                    },
+                    "width": 1
+                  },
+                  "type": "line",
+                  "value": 0,
+                  "visible": true
+                }
+              ],
+              "relativeWeight": 1,
+              "trends": [
+                {
+                  "axis": "y",
+                  "baselines": [],
+                  "breakLine": true,
+                  "columns": [
+                    {
+                      "color": "",
+                      "key": "M1",
+                      "styles": {
+                        "highlighted": {
+                          "fill": {
+                            "color": "",
+                            "opacity": null
+                          },
+                          "stroke": {
+                            "color": "",
+                            "dashArray": null,
+                            "opacity": null,
+                            "width": null
+                          }
+                        },
+                        "muted": {
+                          "fill": {
+                            "color": "",
+                            "opacity": null
+                          },
+                          "stroke": {
+                            "color": "",
+                            "dashArray": null,
+                            "opacity": null,
+                            "width": null
+                          }
+                        },
+                        "normal": {
+                          "fill": {
+                            "color": "",
+                            "opacity": null
+                          },
+                          "stroke": {
+                            "color": "",
+                            "dashArray": null,
+                            "opacity": null,
+                            "width": null
+                          }
+                        },
+                        "selected": {
+                          "fill": {
+                            "color": "",
+                            "opacity": null
+                          },
+                          "stroke": {
+                            "color": "",
+                            "dashArray": null,
+                            "opacity": null,
+                            "width": null
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "color": "#F0980F",
+                      "key": "M2",
+                      "styles": {
+                        "highlighted": {
+                          "fill": {
+                            "color": "",
+                            "opacity": null
+                          },
+                          "stroke": {
+                            "color": "",
+                            "dashArray": null,
+                            "opacity": null,
+                            "width": null
+                          }
+                        },
+                        "muted": {
+                          "fill": {
+                            "color": "",
+                            "opacity": null
+                          },
+                          "stroke": {
+                            "color": "",
+                            "dashArray": null,
+                            "opacity": null,
+                            "width": null
+                          }
+                        },
+                        "normal": {
+                          "fill": {
+                            "color": "",
+                            "opacity": null
+                          },
+                          "stroke": {
+                            "color": "",
+                            "dashArray": null,
+                            "opacity": null,
+                            "width": null
+                          }
+                        },
+                        "selected": {
+                          "fill": {
+                            "color": "",
+                            "opacity": null
+                          },
+                          "stroke": {
+                            "color": "",
+                            "dashArray": null,
+                            "opacity": null,
+                            "width": null
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "interpolation": "curveLinear",
+                  "radius": 2,
+                  "series": "MotorTemps",
+                  "stack": true,
+                  "type": "line",
+                  "visible": true
+                }
+              ]
+            }
+          ],
+          "series": [
+            {
+              "name": "MotorTemps"
+            }
+          ],
+          "style": {
+            "backgroundColor": "#FFFFFF"
+          },
+          "timeAxis": {
+            "height": 40,
+            "tick": {
+              "label": {
+                "angled": true,
+                "format": "HH:mm"
+              }
+            }
+          },
+          "timeRange": {
+            "dateFormat": "YYYY-MM-DD",
+            "timeFormat": "HH:mm:ss"
+          },
+          "title": {
+            "font": {
+              "color": "#000000"
+            },
+            "style": {
+              "fontWeight": "bold"
+            },
+            "text": "Motor Temp (Last hour)",
+            "visible": true
+          },
+          "xTrace": {
+            "value": {
+              "$": [
+                "ts",
+                0,
+                1780267769303
+              ],
+              "$ts": 1780264970446
+            }
+          }
+        },
+        "type": "ia.chart.timeseries"
+      },
+      {
+        "meta": {
+          "name": "MotorInputs_Label"
+        },
+        "position": {
+          "height": 56,
+          "width": 233,
+          "x": 128.75,
+          "y": 41
+        },
+        "props": {
+          "text": "Motor Inputs",
+          "textStyle": {
+            "fontWeight": "bold",
+            "textAlign": "center"
+          }
+        },
+        "type": "ia.display.label"
+      }
+    ],
+    "meta": {
+      "name": "root"
+    },
+    "position": {
+      "x": 9,
+      "y": 0
+    },
+    "type": "ia.container.coord"
+  }
+}

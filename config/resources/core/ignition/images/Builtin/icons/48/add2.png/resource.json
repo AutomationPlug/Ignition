@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "add2.png"
+  ],
+  "attributes": {
+    "width": 48,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "8.3-migration",
+      "timestamp": "2025-10-07T22:56:18Z"
+    },
+    "size": 251,
+    "lastModificationSignature": "f23debf5fffde9e1cdc606b90333b41c78342b5b04aed5c78bf9baa45297dddc",
+    "height": 48
+  }
+}

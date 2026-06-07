@@ -1,0 +1,19 @@
+{
+  "scope": "G",
+  "description": "The dark-cool theme for Perspective.",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "config.json",
+    "index.css",
+    "variables.css"
+  ],
+  "attributes": {
+    "lastModification": {
+      "actor": "theme-manager",
+      "timestamp": "2025-10-07T22:56:26Z"
+    },
+    "lastModificationSignature": "4c9c7937965ade83446b4329da635f6785da784ae5e94ff7b60131e93eb2ad3f"
+  }
+}

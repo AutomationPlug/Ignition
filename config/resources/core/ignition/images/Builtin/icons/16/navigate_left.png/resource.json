@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "navigate_left.png"
+  ],
+  "attributes": {
+    "width": 16,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "8.3-migration",
+      "timestamp": "2025-10-07T22:56:18Z"
+    },
+    "size": 184,
+    "lastModificationSignature": "24eda741c020ce9207c2d58ff7e3ad07ab1581f8031ea358482b38164f3a6f81",
+    "height": 16
+  }
+}

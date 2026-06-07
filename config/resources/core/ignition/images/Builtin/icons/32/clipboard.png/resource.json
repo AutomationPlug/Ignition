@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "clipboard.png"
+  ],
+  "attributes": {
+    "width": 32,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "8.3-migration",
+      "timestamp": "2025-10-07T22:56:18Z"
+    },
+    "size": 634,
+    "lastModificationSignature": "778e6c6750cd2a72c28c77d59f968f07550e8afa0667f00e852090843a5bd5f2",
+    "height": 32
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "A",
+  "description": "Driver for the popular embedded database system.",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "config.json"
+  ],
+  "attributes": {
+    "lastModification": {
+      "actor": "8.3-migration",
+      "timestamp": "2025-10-07T22:56:18Z"
+    },
+    "uuid": "753a2640-019a-40e8-9d80-66ddd49a7256",
+    "lastModificationSignature": "994cd0c2c1f028e1536d93503ec82b0a759ff6ae438cc4ce87f98824df3b2141",
+    "enabled": true
+  }
+}

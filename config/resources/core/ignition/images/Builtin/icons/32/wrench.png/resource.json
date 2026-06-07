@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "wrench.png"
+  ],
+  "attributes": {
+    "width": 32,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "8.3-migration",
+      "timestamp": "2025-10-07T22:56:18Z"
+    },
+    "size": 1370,
+    "lastModificationSignature": "34f8c425a1a06a91ed4a0b561c816a6e1e547cf2bc9b59be1b22ed87187638b7",
+    "height": 32
+  }
+}

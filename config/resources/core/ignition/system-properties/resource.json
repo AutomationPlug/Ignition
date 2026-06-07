@@ -1,0 +1,16 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "config.json"
+  ],
+  "attributes": {
+    "lastModification": {
+      "actor": "unknown",
+      "timestamp": "2025-10-07T22:56:20Z"
+    },
+    "lastModificationSignature": "7bf6bbc91fa98151e61b66d7b73ea7d2bb2527b78ab65f272a6e7c045c8b536f"
+  }
+}

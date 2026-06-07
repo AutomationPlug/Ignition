@@ -1,0 +1,27 @@
+# Database and tracking files
+**/db/
+**/metricsdb/
+**/autobackup/
+**/db_backup_sqlite.idb
+**/valueStore.idb
+
+# Cache and temporary files
+**/jar-cache/
+**/request.
+**/response.
+*.tmp
+*.bak
+**/var.
+
+# Log files
+*.log
+**/logs/
+
+# Certificates and security certificates
+**/certificates/
+**/keystore/
+
+# Runtime and environment-specific configuration
+**/config/local.
+**/config/resources/local.
+**/.container-init.conf

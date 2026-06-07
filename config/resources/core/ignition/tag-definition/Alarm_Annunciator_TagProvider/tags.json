@@ -1,0 +1,32 @@
+[
+  {
+    "valueSource": "memory",
+    "historyProvider": "Internal_Core_Historian",
+    "alarms": [
+      {
+        "mode": "AboveValue",
+        "setpointA": 85.0,
+        "name": "HighSpeed",
+        "priority": "High"
+      }
+    ],
+    "name": "Machine_Speed_Int32",
+    "historyEnabled": true,
+    "tagType": "AtomicTag"
+  },
+  {
+    "valueSource": "memory",
+    "dataType": "Boolean",
+    "alarms": [
+      {
+        "setpointA": 1.0,
+        "CustomEmailMessage": "Alarm",
+        "name": "Alarm",
+        "label": "Motor",
+        "priority": "High"
+      }
+    ],
+    "name": "Machine_Alarm_Bit",
+    "tagType": "AtomicTag"
+  }
+]

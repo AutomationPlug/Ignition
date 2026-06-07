@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "key1.png"
+  ],
+  "attributes": {
+    "width": 24,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "8.3-migration",
+      "timestamp": "2025-10-07T22:56:18Z"
+    },
+    "size": 521,
+    "lastModificationSignature": "cd86f2811d3b19f3d9565a13b0ecd1120cfec25893d37ea2894023c1fbe6ca1e",
+    "height": 24
+  }
+}

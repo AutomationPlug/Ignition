@@ -1,0 +1,74 @@
+[
+  {
+    "eventScripts": [
+      {
+        "eventid": "alarmActive",
+        "script": "\tcounterTag \u003d \"[~]Motor1_AlarmCount_Int\"\n\tcurrentValue \u003d system.tag.readBlocking([counterTag])[0].value\n\tsystem.tag.writeBlocking([counterTag], [currentValue + 1])"
+      }
+    ],
+    "valueSource": "memory",
+    "historyProvider": "Historian_QuestDb",
+    "alarms": [
+      {
+        "mode": "AboveValue",
+        "name": "Alarm",
+        "setpointA": {
+          "bindType": "Tag",
+          "value": "[~]Motor1_TempHighSetPoint_Int"
+        }
+      }
+    ],
+    "historyEnabled": true,
+    "name": "Motor1_Temp_Int",
+    "defaultValue": 21,
+    "tagType": "AtomicTag"
+  },
+  {
+    "valueSource": "memory",
+    "name": "Motor2_AlarmCount_Int",
+    "defaultValue": 94,
+    "tagType": "AtomicTag"
+  },
+  {
+    "eventScripts": [
+      {
+        "eventid": "alarmActive",
+        "script": "\tcounterTag \u003d \"[~]Motor2_AlarmCount_Int\"\n\tcurrentValue \u003d system.tag.readBlocking([counterTag])[0].value\n\tsystem.tag.writeBlocking([counterTag], [currentValue + 1])"
+      }
+    ],
+    "valueSource": "memory",
+    "historyProvider": "Historian_QuestDb",
+    "alarms": [
+      {
+        "mode": "AboveValue",
+        "name": "Alarm",
+        "setpointA": {
+          "bindType": "Tag",
+          "value": "[~]Motor2_TempHighSetPoint_Int"
+        }
+      }
+    ],
+    "historyEnabled": true,
+    "name": "Motor2_Temp_Int",
+    "defaultValue": 80,
+    "tagType": "AtomicTag"
+  },
+  {
+    "valueSource": "memory",
+    "name": "Motor1_TempHighSetPoint_Int",
+    "defaultValue": 10,
+    "tagType": "AtomicTag"
+  },
+  {
+    "valueSource": "memory",
+    "name": "Motor1_AlarmCount_Int",
+    "defaultValue": 94,
+    "tagType": "AtomicTag"
+  },
+  {
+    "valueSource": "memory",
+    "name": "Motor2_TempHighSetPoint_Int",
+    "defaultValue": 40,
+    "tagType": "AtomicTag"
+  }
+]

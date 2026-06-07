@@ -1,0 +1,33 @@
+{
+  "users": [
+    {
+      "uuid": "1",
+      "username": "MSternberg",
+      "firstName": "",
+      "lastName": "",
+      "schedule": "Always",
+      "description": "",
+      "password": "[155cfdd9]9769349525c94a2f0a67605c6c7ebd26e3d6b643c55d5ee431d366441a231054",
+      "passwordDate": "20250113.180015435-0500",
+      "passwordHistory": [],
+      "badge": "",
+      "createdDate": "20251007.185619796-0400",
+      "lastModifiedDate": "20251007.185619796-0400",
+      "roles": [
+        "3e38b1d5-818d-4b6d-9d61-81c928824030"
+      ],
+      "extraProps": [],
+      "scheduleAdjustments": [],
+      "contactInfos": []
+    }
+  ],
+  "roles": [
+    {
+      "uuid": "3e38b1d5-818d-4b6d-9d61-81c928824030",
+      "rolename": "Administrator",
+      "description": "",
+      "createdDate": "20251007.185619796-0400",
+      "lastModifiedDate": "20251007.185619796-0400"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "dataFormatTypeWrapper": "Sparkplug_B_v1_0_Protobuf",
+  "hostnameVerification": true,
+  "keepAlive": 30,
+  "mqttServerConnectionEnabled": true,
+  "password": {
+    "data": {
+      "ciphertext": "dQRIMa_2ZlZneQ",
+      "encrypted_key": "yacD_nWPcXik6QlbTTTWVCgjlH9AX4Wgu2DFqWHlyJ4RR3jIo6k5gw",
+      "iv": "TBj7gs1j1PSAjrSw",
+      "protected": "eyJhbGciOiJBMjU2S1ciLCJlbmMiOiJBMjU2R0NNIiwiaWF0IjoxNzU5ODc4MTI2LCJ6aXAiOiJERUYifQ",
+      "tag": "ieik2yR2BzLJn1NU_UeN5g"
+    },
+    "type": "Embedded"
+  },
+  "reconnectDelay": 1000,
+  "rpcHostnameVerification": true,
+  "rpcPassword": {
+    "data": {
+      "ciphertext": "0buvNj3Dk2gNnw",
+      "encrypted_key": "CDqV2_7bM1Zs4JERAR-N388sIigzOeWkKMQ_1aJF6maEmGtkpjzLzw",
+      "iv": "c1eNe1tkdzKSFYZV",
+      "protected": "eyJhbGciOiJBMjU2S1ciLCJlbmMiOiJBMjU2R0NNIiwiaWF0IjoxNzU5ODc4MTI2LCJ6aXAiOiJERUYifQ",
+      "tag": "p2Dow2NK8IJ5Ldntp1Jeew"
+    },
+    "type": "Embedded"
+  },
+  "rpcUsername": "admin",
+  "serverSet": "Default",
+  "subscribeToLegacyStateTopic": true,
+  "url": "tcp://localhost:1883",
+  "username": "admin"
+}

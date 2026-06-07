@@ -1,0 +1,19 @@
+{
+  "scope": "A",
+  "description": "The official MySQL JDBC Driver, Connector/J.",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "config.json"
+  ],
+  "attributes": {
+    "lastModification": {
+      "actor": "8.3-migration",
+      "timestamp": "2025-10-07T22:56:18Z"
+    },
+    "uuid": "b883bd4d-5d85-42ad-a508-2889edd34c03",
+    "lastModificationSignature": "f5e040cfddafb0991f2680cfc449c14219fb6b36a3bd13e4b2a55edffea2bcf5",
+    "enabled": true
+  }
+}

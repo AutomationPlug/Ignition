@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "logic_not.png"
+  ],
+  "attributes": {
+    "width": 48,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "8.3-migration",
+      "timestamp": "2025-10-07T22:56:18Z"
+    },
+    "size": 1320,
+    "lastModificationSignature": "ad39cc40b24eeb96ea8fccee93629369c96d4d770a6e30e18c1b7ec4aac6da16",
+    "height": 48
+  }
+}
